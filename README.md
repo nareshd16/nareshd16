@@ -50,9 +50,7 @@ Projects I'm working on:
 
 ## Connect With Me
 
-- LinkedIn: 
-
-https://www.linkedin.com/in/nareshdurai16
+- LinkedIn: https://www.linkedin.com/in/nareshdurai16
 - Email:nareshdurai06@gmail.com
 
-- Email: YOUR_EMAIL
+
