@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi, I'm D Naresh</h1>
-<h3 align="center">Computer Science Undergraduate | Software Development | AI</h3>
+<h3 align="center">Computer Science Undergraduate | Software Development | AIML Enthusiast</h3>
 
 <p align="center">
   <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
