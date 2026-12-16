@@ -46,7 +46,7 @@ Projects I'm working on:
 - Data Structures and Algorithms
 - Object-Oriented Programming
 - Git and GitHub
-- Artificial Intelligence
+- Artificial Intelligence and machine learning
 
 ## Connect With Me
 
